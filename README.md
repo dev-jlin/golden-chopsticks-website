@@ -2,7 +2,7 @@
 
 A custom online takeout ordering website that I built from scratch with the goal of possibly replacing our third-party operated website which charges monthly expenses with our own that will offer more personalized control and support our budget. Using modernized designs, the website aims to look appealing as well as user-friendly with carefully designed clean UI.
 
-🔗 **Live Demo:** *(My Cloudflare link here after deploying!)*
+🔗 **Live Demo:** *https://golden-chopsticks-tequesta.johnlin-dev.workers.dev*
 
 > **Note:** This is a front-end demo. I intentionally removed the Web3Forms API key so real takeout orders cannot be placed through this version. Between deciding on which website to use, we decided that the third-party service was more reliable in terms of a dedicated tech team and services such as secure online payment options and customer phone outreach notifications. Customers should still use our current third-party-managed website to place orders.
 
