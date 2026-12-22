@@ -171,7 +171,7 @@ body {
 
 /* 4. HOME PAGE: HERO BANNER, ABOUT US, LOCATION & HOURS */
 .hero-section {
-  background-image: url('hero-bg.png');
+  background-image: url('hero-bg.PNG');
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center 45%;
