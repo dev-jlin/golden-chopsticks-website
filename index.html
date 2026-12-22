@@ -1,1 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
 
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Golden Chopsticks | Chinese Food Takeout, Tequesta, FL</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+ 
+  <!-- 1. TOP HEADER, LIVE HOURS BADGE & FOLDER-TAB TOOLBAR -->
+  <div class="top-banner-wrapper">
+
+    <!-- RESTAURANT TITLE & CALL BUTTON -->
+    <header class="brand-header">
+      <h1>Golden Chopsticks Chinese Food — Tequesta, FL</h1>
+      <p class="tagline">Fresh Food Every Day • Fast Local Carryout • Family Owned, Family Focused</p>
+       
+      <!-- LIVE OPEN / CLOSED STATUS PILL (AUTO-UPDATE script.js)-->
+      <div id="live-status-badge" class="status-pill">Checking hours...</div>
+      <br>
+       
+      <a href="tel:5617488688" class="call-btn">Call to Order (TEL): +1 (561) 748-8688</a>
+    </header>
+ 
+    <!-- NAVIGATION TABS -->
+    <nav class="navbar">
+      <div class="nav-links">
+        <button id="btn-home" class="nav-btn active">Home</button>
+        <button id="btn-menu" class="nav-btn">Menu</button>
+        <button id="btn-order" class="nav-btn">My Order (<span id="nav-cart-count">0</span>)</button>
+      </div>
+    </nav>
+
+  </div>
+   
+  <!-- 2. TAB 1: HOME PAGE -->
+  <main id="page-home">
+   
+    <!-- HERO BANNER -->
+    <section class="hero-section">
+      <div class="hero-overlay">
+        <h2>Authentic Flavors. Fresh Ingredients. Every Order.</h2>
+        <p>Classic Asian recipes prepared hot and fast for your family table.</p>
+      </div>
+    </section>
+   
+    <!-- ABOUT US CARD -->
+    <section class="content-section">
+      <div class="about-section">
+        <h2>About Us</h2>
+        <div class="gold-divider"></div>
+        <p>
+          Welcome to <strong>Golden Chopsticks!</strong>
+          We are a family-owned and operated Chinese carryout kitchen dedicated to serving our customers with generous portions of classic Asian dishes made everyday with fresh ingredients, house-made sauces, and just the right heat. Whether you're grabbing a quick lunch combo or feeding the entire family, you can trust us to prepare your order right from the moment you call.
+        </p>
+      </div>
+    </section>
+ 
+    <!-- LOCATION, HOURS, & CARRYOUT INFO GRID -->
+    <section class="content-section">
+      <div class="info-grid">
+ 
+        <!-- LEFT COLUMN: LOCATION & EMBEDDED MAP -->
+        <div class="info-card location-card">
+          <h2>Our Location</h2>
+          <div class="gold-divider"></div>
+          <p><strong>Our Focus:</strong> Proud to serve our customers from Jupiter, Tequesta, and Martin County.</p>
+          <p><strong>Address:</strong> 644 US-1, Tequesta, FL 33469</p>
+          <p><strong>Business Telephone:</strong> +1 (561) 748-8688</p>
+          <p><strong>Nearby Landmarks:</strong> Starbucks, Rancho Chico, Publix. Located in Countyline Plaza.</p>
+          <div class="map-box">
+            <!-- GOOGLE MAP EMBEDDED LINK -->
+            <iframe
+              src="https://google.com/maps?q=26.966035,-80.086626&z=16&output=embed"
+              width="100%"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy">
+            </iframe>
+          </div>
+        </div>
+   
+        <!-- RIGHT COLUMN: HOURS + CARRYOUT INFO STACKED -->
+        <div class="right-column">
+         
+          <!-- HOURS CARD -->
+          <div class="info-card">
+            <h2>Hours of Operation</h2>
+            <div class="gold-divider"></div>
+            <ul class="hours-list">
+              <li><span>Monday</span> <span>Closed</span></li>
+              <li><span>Tuesday – Saturday</span> <span>11:00 AM – 9:30 PM</span></li>
+              <li><span>Sunday</span> <span>3:00 PM – 9:30 PM</span></li>
+            </ul>
+          </div>
+     
+          <!-- CARRYOUT INFO CARD -->
+          <div class="info-card">
+            <h2>Carryout Info</h2>
+            <div class="gold-divider"></div>
+            <ul class="hours-list">
+              <li><span>Average Prep Time</span> <span>15 – 20 Minutes</span></li>
+              <li><span>Lunch Specials</span> <span>11 AM – 3 PM</span></li>
+              <li><span>Payments Accepted</span> <span>Cash &amp; Most Cards (In Store)</span></li>
+            </ul>
+            <p class="allergy-note">We want you to be pleased with your order. Please inform us of any food allergies when placing your order.</p>
+          </div>
+   
+        </div>
+      </div>
+    </section>
+
+  </main>
+ 
+  <!-- 3. TAB 2: MENU PAGE (HIDDEN UNTIL CLICKED) -->
+  <main id="page-menu" class="hidden">
+    <div class="menu-layout">
+   
+      <!-- LEFT SIDEBAR: STICKY 19 CATEGORIES -->
+      <aside class="category-sidebar">
+        <h3>Categories</h3>
+        <div class="gold-divider"></div>
+        <ul id="category-nav-list">
+          <!-- JavaScript automatically generates all 19 category buttons here -->
+        </ul>
+      </aside>
+       
+      <!-- RIGHT COLUMN: SEARCH BAR + CATEGORY CARDS -->
+      <div class="menu-right-column">
+       
+        <!-- LIVE SEARCH BAR -->
+        <div class="search-bar-box">
+          <div class="search-input-wrapper">
+            <input
+              type="text"
+              id="menu-search-input"
+              placeholder="Search dishes or ingredients (e.g., Egg Drop, Broccoli, Spicy)..."
+            >
+            <button id="clear-search-btn" class="clear-search-btn hidden" title="Clear Search">&times;</button>
+          </div>
+        </div>
+       
+        <!-- CATEGORY SECTIONS CONTAINER -->
+        <section class="menu-content-area" id="menu-sections-container">
+          <!-- BUILT AUTOMATICALLY BY script.js -->
+        </section>
+         
+        <!-- EMPTY SEARCH FALLBACK MESSAGE -->
+        <p id="no-search-results" class="info-card hidden" style="text-align: center; color: #555555;">
+          No dishes matched your search. Try another keyword or click the &times; button to reset.
+        </p>
+         
+      </div>
+       
+    </div>
+  </main>
+   
+  <!-- 4. TAB 3: MY ORDER & CHECKOUT PAGE -->
+  <main id="page-order" class="hidden">
+    <section class="content-section order-container">
+   
+      <!-- ACTIVE CART & CHECKOUT FORM -->
+      <div id="cart-active-view" class="info-card">
+        <h2>Your Carryout Order</h2>
+        <div class="gold-divider"></div>
+        <p class="order-subtitle">Pay in person upon pickup at <strong>644 US-1, Tequesta, FL</strong>. No online payment accepted.</p>
+       
+        <!-- CART ITEMS LIST -->
+        <div id="cart-items-list"></div>
+         
+        <!-- EMPTY CART FALLBACK -->
+        <div id="empty-cart-box" class="empty-cart-box">
+          <p>Your order is currently empty.</p>
+          <button type="button" id="browse-menu-btn" class="call-btn" style="margin-top: 14px; cursor: pointer;">Browse the Menu</button>
+        </div>
+       
+        <!-- SUBTOTAL, ESTIMATED TAX, ESTIMATED TOTAL & CUSTOMER CHECKOUT FORM (HIDDEN WHEN CART IS EMPTY) -->
+        <div id="checkout-section" class="hidden">
+          <div class="order-totals-box">
+            <div class="total-row" style="font-size: 1.05rem; font-weight: 600;">
+              <span>Subtotal</span>
+              <span id="cart-subtotal">$0.00</span>
+            </div>
+            <div class="total-row" style="font-size: 1.05rem; font-weight: 600; margin-top: 6px;">
+              <span>Estimated Tax (6.5%)</span>
+              <span id="cart-tax">$0.00</span>
+            </div>
+            <div class="total-row" style="margin-top: 10px; padding-top: 10px; border-top: 1px solid #D8CFC0;">
+              <span>Estimated Total</span>
+              <span id="cart-total">$0.00</span>
+            </div>
+            <p class="tax-note">* Final total confirmed at the register upon pickup.</p>
+          </div>
+         
+          <h3 class="checkout-heading">Pickup Contact Details</h3>
+          <form id="checkout-form" class="checkout-form">
+            <input type="checkbox" name="botcheck" id="botcheck" class="hidden" tabindex="-1" autocomplete="off">
+             
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="cust-first-name">First Name *</label>
+                <input type="text" id="cust-first-name" required placeholder="Jane">
+              </div>
+              <div class="form-group">
+                <label for="cust-last-name">Last Name *</label>
+                <input type="text" id="cust-last-name" required placeholder="Doe">
+              </div>
+            </div>
+             
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="cust-phone">Phone Number *</label>
+                <input type="tel" id="cust-phone" inputmode="numeric" maxlength="14" required placeholder="(###) ###-####">
+              </div>
+              <div class="form-group">
+                <label for="cust-email">Email Address *</label>
+                <input type="email" id="cust-email" required placeholder="jane@example.com">
+              </div>
+            </div>
+             
+            <button type="submit" id="submit-order-btn" class="add-to-order-btn" style="width:100%; margin-top: 10px; font-size: 1.1rem;">
+              Send Carryout Order to Kitchen
+            </button>
+            <p id="order-error-msg" class="order-error-msg hidden"></p>
+          </form>
+        </div>
+      </div>
+       
+      <!-- POST-SUBMISSION RECEIPT (PRINT / SCREENSHOT VIEW) -->
+      <div id="order-receipt-view" class="info-card receipt-card hidden">
+        <div class="receipt-badge">✓ Order Sent to Golden Chopsticks!</div>
+        <h2>Carryout Order Summary</h2>
+        <div class="gold-divider"></div>
+        <p class="receipt-tip">Please <strong>screenshot or print</strong> this summary for your records. Pay when you pick up your food in ~15–20 minutes!</p>
+         
+        <div id="receipt-details" class="receipt-details"></div>
+         
+        <div class="receipt-actions">
+          <button type="button" onclick="window.print()" class="call-btn" style="cursor: pointer;">Print / Save PDF</button>
+          <button type="button" id="start-new-order-btn" class="nav-btn" style="border-radius: 5px; border-bottom: 2px solid var(--warm-gold);">Start New Order</button>
+        </div>
+      </div>
+       
+    </section>
+  </main>
+ 
+  <!-- FLOATING CART BAR (APPEARS WHEN AT LEAST 1 ITEM IS IN CART) -->
+  <button id="floating-cart-btn" class="floating-cart-btn hidden" type="button">
+    <span id="floating-cart-text">🛒 View Order (0) – $0.00</span>
+  </button>
+ 
+  <!-- 5. DISH DETAILS & ADD-TO-ORDER POP-UP MODAL -->
+  <div id="dish-modal" class="modal-backdrop hidden">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h2 id="modal-title">Dish Name</h2>
+        <button id="close-modal-btn" class="close-btn">&times;</button>
+      </div>
+      <div class="gold-divider" style="margin: 10px 0 15px;"></div>
+     
+      <span id="modal-spicy-badge" class="spicy-tag hidden">🌶 Spicy</span>
+     
+      <div class="modal-section">
+        <h4>Description</h4>
+        <p id="modal-desc">Description goes here.</p>
+      </div>
+     
+      <div class="modal-section">
+        <h4>Ingredients</h4>
+        <p id="modal-ingredients">Ingredients go here.</p>
+      </div>
+     
+      <!-- 1. REQUIRED SIZE SELECTION -->
+      <div class="modal-section">
+        <h4>Select Size</h4>
+        <div id="modal-sizes" class="modal-options-list">
+          <!-- JAVASCRIPT BUILDS RADIO BUTTONS FOR SMALL/LARGE, PINT/QUART, OR REGULAR -->
+        </div>
+      </div>
+       
+      <!-- 2. OPTIONAL CATEGORY ADD-ONS (HIDDEN AUTOMATICALLY IF CATEGORY HAS NONE) -->
+      <div id="modal-addons-section" class="modal-section hidden">
+        <div id="modal-addons" class="modal-options-list">
+          <!-- JAVASCRIPT BUILDS CHECKBOXES FROM CATEGORY RULES -->
+        </div>
+      </div>
+     
+      <!-- 3. SPECIAL INSTRUCTIONS -->
+      <div class="modal-section">
+        <h4>Special Instructions (Optional)</h4>
+        <textarea id="modal-instructions" placeholder="e.g., Extra spicy, no onions, extra duck sauce..."></textarea>
+      </div>
+       
+      <!-- 4. QUANTITY STEPPER & ADD TO ORDER BUTTON -->
+      <div class="modal-footer-actions">
+        <div class="qty-control">
+          <button type="button" id="qty-minus-btn" class="qty-btn">–</button>
+          <span id="modal-qty-display">1</span>
+          <button type="button" id="qty-plus-btn" class="qty-btn">+</button>
+        </div>
+         
+        <button type="button" id="add-to-order-btn" class="add-to-order-btn">
+          Add to Order &mdash; $0.00
+        </button>
+      </div>
+    </div>
+  </div>
+ 
+  <!-- 5. FOOTER & JAVASCRIPT LINK -->
+  <footer>
+    <p>© 2026-2027 Golden Chopsticks Chinese Restaurant. Carryout Only. Tequesta, FL.</p>
+  </footer>
+   
+  <script src="script.js"></script>
+</body>
+</html>
